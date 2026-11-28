@@ -1,9 +1,11 @@
 {
   "version": "2.1",
-  "updated_at": "2026-11-28T21:41:35+00:00",
+  "updated_at": "2026-11-28T22:41:04+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 13,
+  "errors": [
+    "\"Breitling\" Chronomat: HTTPError"
+  ],
   "items": [
     {
       "id": "c7d433e24177066531977df3",

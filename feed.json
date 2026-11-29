@@ -1,11 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-11-29T07:02:12+00:00",
+  "updated_at": "2026-11-29T08:47:45+00:00",
   "queries": 14,
-  "successful_queries": 13,
-  "errors": [
-    "\"Breitling\" Ελλάδα: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "c7d433e24177066531977df3",

@@ -1,9 +1,11 @@
 {
   "version": "2.1",
-  "updated_at": "2026-11-30T18:06:11+00:00",
+  "updated_at": "2026-11-30T20:02:11+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 13,
+  "errors": [
+    "\"Breitling\" site:instagram.com Greece: HTTPError"
+  ],
   "items": [
     {
       "id": "c7d433e24177066531977df3",
@@ -25,7 +27,7 @@
       "id": "945cdd9b6975d7696ca98808",
       "title": "To Navitimer Twin Jet στη βασική συλλογή της Breitling - Kathimerini",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTdObzQ1N2l1QnF1WXVpNE5GRlVoRDgxby1CUU5SNml0NnFVRWxjOF9qOU4zT0wyVVRxbmxGQ2xqLVRYX2k4Z0V3Z0NnUGY4NU5vSXB2V0RBNldERHZ6OEIxcjJIaXAyMkZJMWgzbERJdTY1LTlfNXlvN09NTkhYdnNmNmZRYzVSYmxSTVpCdnhBUlVhcFRpR21SQjd4clg2RF9JUDBpbXc?oc=5",
-      "date": "2026-11-21T13:03:08+00:00",
+      "date": "2026-11-21T08:00:00+00:00",
       "source": "Kathimerini",
       "category": "international"
     },

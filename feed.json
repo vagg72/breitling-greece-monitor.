@@ -1,13 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-11-30T06:11:13+00:00",
+  "updated_at": "2026-11-30T08:42:31+00:00",
   "queries": 14,
-  "successful_queries": 11,
-  "errors": [
-    "\"Breitling\" ελληνικά ρολόγια: HTTPError",
-    "\"Breitling\" watch launch: HTTPError",
-    "\"Breitling\" site:facebook.com Greece: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "c7d433e24177066531977df3",
@@ -635,10 +631,10 @@
     },
     {
       "id": "9ccf4e792f11b0ec49be759c",
-      "title": "Λαμπερά εγκαίνια του πρώτου flagship store της Breitling - Cosmopoliti.com - Χριστίνα Πολίτη",
+      "title": "Λαμπερά εγκαίνια του πρώτου flagship store της Breitling - Cosmopoliti.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmdiOUlzMEJnNE9EajFqNTAtODY1MnN1YU1xbTROeDRaNTFzQ3l5VGYtUUdyVWowWmI5QnN0Q0FKQUZOR1hRZ2lwdUxna1VJcm5zLWFlQWpkSkJwLTZmcDVuS1J0eExZeWFFSkhPdzBBR2Q2RmJoVW1qbnp3bUVxQmlnQnZqS1lo?oc=5",
       "date": "2021-10-23T07:00:00+00:00",
-      "source": "Cosmopoliti.com - Χριστίνα Πολίτη",
+      "source": "Cosmopoliti.com",
       "category": "international"
     },
     {

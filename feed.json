@@ -1,11 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-03T08:22:13+00:00",
+  "updated_at": "2026-12-03T11:19:21+00:00",
   "queries": 14,
-  "successful_queries": 13,
-  "errors": [
-    "\"Breitling\" watch news: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "0b580333515952befd09be42",

@@ -1,9 +1,11 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-06T11:45:29+00:00",
+  "updated_at": "2026-12-06T12:53:44+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 13,
+  "errors": [
+    "\"Breitling\" watch launch: HTTPError"
+  ],
   "items": [
     {
       "id": "0b580333515952befd09be42",

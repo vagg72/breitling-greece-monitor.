@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-06T07:13:17+00:00",
+  "updated_at": "2026-12-06T08:47:54+00:00",
   "queries": 14,
   "successful_queries": 14,
   "errors": [],
@@ -539,6 +539,14 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1JHcjk3eUZlZ09FMmI0MVI2Q2g2MEcwOFZCY3czdVE0eXpzZGNoRnJCYV9jUTc4c0hVYU5iWkRSWk1GZkhoZ2ZaQWppVEJNZkpLaF9MWkZkV1pfTjFyMlAyQTRnSF9GM2J1Um9aS3BTcXM0X3lWZWxqZUlkOUd0Vmc1T0gtU01wU1R4anpkLVF2SlE5SDk3YzlaQW52LW52VHdSbmE5Tm4?oc=5",
       "date": "2023-06-12T07:00:00+00:00",
       "source": "Downtown.gr",
+      "category": "greece"
+    },
+    {
+      "id": "0b1227029090bd9adabe3e3c",
+      "title": "Η Breitling υποδέχτηκε την Kooreloo σε ένα καλοκαιρινό party στην καρδιά της Αθήνας - Ladylike.gr",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0x3eGNmTkdpcEt3TlZjTHE0VmUxN1N6VG1nTkk3RXQ1RzFjY3NaamNMZGxuR1p0VHZpeHl2VnQ3QkcwZFY0bU1qV3FSa1dFRHlyWTJNVERXZGl5V1RidzBrb0tSWkdCSThYaWVhVGVPX3dDMkFfemNUbGNsazZUZDEtZURqYUlpLUZjUHdpVVVVYjBDQklvNzEzS2k1b3NZMkVtYWdkNUxlb3JmVFAyYmk4TXRYUdIBvgFBVV95cUxNVFpCRXlmM1JRMUd4UFJ2X2w4RVhKZGp1WVdxd0gwLWJfcC02RjQzU1BoWGI5bWJVc1ZfZmluQWFTRm94Vks2ekswQ0hOYXJKZW9hQ2p4M2pIb1cxSU1QYkJHNlhXTjJkdS1jQklhS2QyTWhObENnaU9hYUpQcmhMejB4TFpqcC1WLVlMTTlpTGVXbm9iSDktWFFrRVFwbFJuRmdsZkgtWGM2OHZuT1RyU05YclVDMU85ZDZBZkhR?oc=5",
+      "date": "2023-06-08T07:00:00+00:00",
+      "source": "Ladylike.gr",
       "category": "greece"
     },
     {

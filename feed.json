@@ -1,9 +1,11 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-10T02:44:30+00:00",
+  "updated_at": "2026-12-10T17:54:31+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 13,
+  "errors": [
+    "\"Breitling\" Superocean: HTTPError"
+  ],
   "items": [
     {
       "id": "7c30055f245c22f791600610",
@@ -246,6 +248,14 @@
       "category": "international"
     },
     {
+      "id": "503960eb2a405d6c76703b6a",
+      "title": "🏀🥹 «Δουλεύω με την Breitling εδώ και πέντε χρόνια και μοιραζόμαστε τις ίδιες αξίες και όραμα. Είναι τιμή μου. Αλλά αυτό που κάνει όλα αυτά ακόμα πιο απίστευτα για μένα είναι η καταγωγή μου. Ως παιδί, πουλούσα γυαλιά ηλίου για και ρολόγια στους δρόμους της Αθήνας. Όλα όσα μου δίδαξαν οι γονείς μου – πειθαρχία, σκληρή δουλειά, να τα δίνω όλα – έχουν μείνει μαζί μου και στη ζωή μου. Και τώρα, χρόνια αργότερα, έχω το δικό μου ρολόι και εκπροσωπώ μία από τις μεγαλύτερες εταιρείες του κλάδου στον κόσμο, με μεγάλη παράδοση. Είναι τρελό να το σκεφτεί κανείς: Ήμουν δεκαέξι ετών όταν σταμάτησα να το κάνω. Το θυμάμαι σαν να ήταν χθες».\n\n-Γιάννης Αντετοκούνμπο. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxQWXBkdnE2SmlJLWNmbDN2SE5RUHNMQjFZYVV3WWt6MGxlWlI0RDBsVVZwTUZZXzgwbi1za2FWdDBsQ2hxaGRscDRYMF80ME9NYVZ3b0szSGYzSlg2aTNtVkljUEFSaVhpUHhZWDlHU2xPTVZ6VU4wYUY1MHd3MFExdWRMUmRyS2lmeGM3RGk5Sm9VNkNCVWJjMG9vYVY5a19VVFpvMm1XTkM5UDZBRE5oMEZjQldvbGpqREt1U2dvbWFQdHh4Q1VhOGl0X3dsVnE4Q2xteUpJTGE1cjdtRy14OTd2NXdWcUtTTDYzc3NTUXBaMnBkYzM2S1A3cTMxb2VOR2VobWtfbHc0OGh1eExkT2JINldtNlVaYUtiNGpkMzZuZXpwUVJ0aDJNRnNVLTVoMkltZlBGRmE1ZmowTUp6aVMwcDl4ZXZmNUZkd1Y0WTdLV25MZzZheTQ4V3Fpbnd3STQ2ZlJIT3RvQi1IMExuLWk1Q3F1c2JOUENQNXdoaTZuNnJKODZQMzlpX1ZyMTZvZ3VjYm96Zy1ZYW1pMExxZkdEY1JGSzlJVDRWbk9sVmlPZW1qLUZoSmNadVZlQ1YxcW52dWJzNFo4a1lUSHltVjBKNGVqbDhsa0d3eVFpOEp3Y3ZnY01EMjVOekxNZEdkTTB5SGlkb0JPWGx3OW9SVFhKNi1MTUd1VTkyXy1ycVludmxYcThtX3VWQmktVUFCcXN0M1NNOHJmeC1hYTNYdDItcE1kZ2Ffd09OYXBZR1E0NF9GbkpVVTZtaHkwTGkxTGdYc3ln?oc=5",
+      "date": "2026-05-31T07:00:00+00:00",
+      "source": "Facebook",
+      "category": "greece"
+    },
+    {
       "id": "8ab1f018a215b355b7d33075",
       "title": "Birthday party στη Βουκουρεστίου με ξεκάθαρα Breitling’s vibes - k-mag.gr",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2dZVWx2OW9qV2JaVmtkUHJHQkxVTFA0SnNEWXdVZzdaM0FlS1BoaUZHeVJVWVVoYnk1S2Y1UUM5dDNMMG10MnR3SW1DekVYTGFCbmNCVzlOYnpHSHo4MVMyTmtJM1d0UkgtU19kdGhvSzYyYi1xblJOUDFTMVFIM0dSdlhSd2ZocE8w?oc=5",
@@ -395,6 +405,14 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFh4R3pVSnFoaFZ3bi0xbWFteVZjOXJHSGt4REx4X0pidUdMbXFtVG5lUkE2VVc0MG5CS0hlSlllbXUtTnl1cUdkajZwMkFfR0hmRGR1dGQxb3M4TWFCMDM2aEZJd1RBOWdqUVhPVDFJSS1hZ05KSlFmYnRNVjdTa2MxSnpQX3hyUEpFdQ?oc=5",
       "date": "2024-12-06T08:00:00+00:00",
       "source": "GLOW.GR",
+      "category": "international"
+    },
+    {
+      "id": "68158ded533fc5054f1b8e7a",
+      "title": "Η Breitling επεκτείνει τη συλλογή Avenger με νέα μεγέθη, υλικά και μοντέλα «Night Mission» - Insider.gr",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkItMkJTRGM2Sm5Nczc5VjFNN185MjJ2Q01IZkdJZnVGTkFPNDFMTEF0RVNqeW11WkY5eE5TeTluNE4xbjBXSk91d3c2VUdUTllFWWJvV1lGeEctblZ2bFJsNXVENWZDNi01WjdaZ3VaQnNYN1EzazQ4ZWs3Ym8wUnVzd0tCYVMtOXlCYlM0WG5aQjQ0MWN4cHVGS2h2OUtsMEZEaTB1VnBIYXVKOFFvT3dvTmgzSmo50gG-AUFVX3lxTE5PbmhLelpqelhneVZVT2dlOXM2OVVWRmVDWjFBaXZsbEk2MEt0U3RmdllnSUg5X0hpUmFTUzZldE0wOGp1SlQtYkxRQXJieDFFdXo4eFpfa2VfQUowNllqUXROWjZVb2h5d085d0hSVGZrZ2NxaHpYR3Z3aTlaSjNnOXpGTTVvemluWnliMlVCODgxMk5uNmdLalBieEFUa3BvZS0zdmFxcTlqaHNHTE93dnRJQklRYmplMnFpa2c?oc=5",
+      "date": "2024-10-22T07:00:00+00:00",
+      "source": "Insider.gr",
       "category": "international"
     },
     {

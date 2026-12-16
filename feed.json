@@ -1,13 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-16T06:25:01+00:00",
+  "updated_at": "2026-12-16T17:51:44+00:00",
   "queries": 14,
-  "successful_queries": 11,
-  "errors": [
-    "\"Breitling\" boutique Greece: HTTPError",
-    "\"Breitling\" Navitimer: HTTPError",
-    "\"Breitling\" watch news: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",
@@ -224,6 +220,14 @@
       "date": "2026-10-12T07:00:00+00:00",
       "source": "Instagram",
       "category": "greece"
+    },
+    {
+      "id": "7d7af9bee6bf69f935da9402",
+      "title": "@alvaromorte on the new \"LA PASIÓN\" issue of @baptista_greece ❤️‍🔥 So happy to see Álvaro featured in this beautiful issue, alongside @breitling , talking about curiosity, discipline, time, and his journey of constantly evolving. ⏳✨ Publisher & Director @con - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKNmxubXZQZ0lWOU93VlQ0ZUxXelp4Y3RHSno3RmRxTE01RnFtQU0tNFpVck1iZTlybWRnVG1WaGRPQmhWY01jNGNjUGRVOE1kQUE?oc=5",
+      "date": "2026-09-17T07:00:00+00:00",
+      "source": "Instagram",
+      "category": "international"
     },
     {
       "id": "0622f5137daaf5134abcb5ae",

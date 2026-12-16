@@ -1,9 +1,13 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-15T12:32:52+00:00",
+  "updated_at": "2026-12-16T06:25:01+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 11,
+  "errors": [
+    "\"Breitling\" boutique Greece: HTTPError",
+    "\"Breitling\" Navitimer: HTTPError",
+    "\"Breitling\" watch news: HTTPError"
+  ],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",
@@ -238,6 +242,14 @@
       "category": "international"
     },
     {
+      "id": "98e9f776e38f8f781abc55ec",
+      "title": "✅ Rolex Datejust – Service & Γυάλισμα\n\nΟλοκληρωμένη συντήρηση του μηχανισμού και προσεκτικό γυάλισμα της κάσας και του μπρασελέ, με στόχο την αποκατάσταση της άψογης λειτουργίας και της χαρακτηριστικής λάμψης του ρολογιού, με σεβασμό στην αρχική του αισθητική.\n\n• Λεωφ.Ιασωνίδου 28, Ελληνικό - 2114173079 \n• Στρ.Καραισκάκη 89, Χαϊδάρι - 2105326541 \n\n#tzavaras #tzavarasluxurywatches #watchrepair #rolex #breitling - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPLWdmTVFZbTA5X2RoYWNLNXVGbmhYVHNlT2tQNU1URDVVVkRzYmpJVVRnRWI5NmFGOGlmMW5RRm1fZmtkYkVySjFmbHFCeWJ4S1YzWWM5UG54WV9feGV0TDloaFRNY2VWbzJDQTU0R3ZnQzhKbTU4YUJzLU5hS3VyMGwxS21HTkI0T3UwUm9WWVpKeUJLdVFUbk5UVExOaWhfTW94VkhuRnJfSnRiLTRvRENQTkFuVXFQWG5Dcll6YnhvQll0Y3ZFMGZwS1htVmxSdERtRUg4Wm9QY28wamx6ZGZTaFREbWtYRlV4TFRvWXlKV3hvb0Fac1I1V2JhZ0RaeDNJdExwSXhDVmRBZlVvNldQLVRFSS1jeC1IYjdkMVh2QWU0bmNCMHdMLXRnbGRuV1FwcWp3Y2FxOGhHcGtjOXg0aldHSUIyY2d5Qkk4cDFRVW5pc0oyZmFEZi0xbXpheW5UU1RiQjZKR0kyYkh1ZU5Tb05EdDlBc0pYYW5YM0lpNjBtOGhvanNDN3dFNWRoZjNpaFpEei1vMVVvZm95TzRyS0Q4d1YyRm5YTzNFamh1XzB6MU5OcjBMYVUyUTRqRXo3bC11c1F0S1pkZGM1OTVkTURKRlRiNmx0WkZiZmg5NVl1REctTkQ5ZHJNRllEbl96TkpJeGdJVmVRdlFHazlPSW5zLUtMUGREZ0QtcHAyVnVZdVpJZmJhbjQ1YUp6RUs5T2JVMTcta0lRakRsaGdB?oc=5",
+      "date": "2026-09-03T07:00:00+00:00",
+      "source": "Facebook",
+      "category": "greece"
+    },
+    {
       "id": "31a7219f01f8b0ec0fb99271",
       "title": "Όταν η Breitling «κουμπώνει» το καντράν της στην Aston Martin DB5 - STARTUPPER",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHZULTlxT1pxZlBmQ2pjT2lCZmNxOGw3SWVKYzIxQlZlMWtKcWdnUWdvRGdHSk54aVkxdmE4RDJUbjluYTk4NWtWbm50azNneHJjWnloaVptZXRwZGtJMTJtckxSYUdKUjZJVGlMc21oMHE0enBWalFyTi1UUDNpOEhsa3BVa0FzYk1VckFfNzhZQm5KOWpUcnRGamRHQQ?oc=5",
@@ -415,10 +427,10 @@
     },
     {
       "id": "b439959406c78570d108964c",
-      "title": "Η Breitling και ο Erling Haaland υπογράφουν το πιο διαστημικό ρολόι της χρονιάς - downtown.gr",
+      "title": "Η Breitling και ο Erling Haaland υπογράφουν το πιο διαστημικό ρολόι της χρονιάς - Downtown.gr",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3U2QXphblBvaXFFeXlZcldELU1LVkJmNl9fRUxRbkxJb1JfangteGtQRk9Ualp1QXJnaWVBTjJUQk83MjllYnRJNjZBcmlrRXM2d3NCSEI3U2wxV3R3MFVjbXI3VGJIS2tTYmdZUzQyWlNHcVVBS3hMblR1UWlmbjJ3ck8zTUpOcEJhQ2piZExOVExZenNrNklKcTM4SExwMl9J?oc=5",
       "date": "2025-07-16T07:00:00+00:00",
-      "source": "downtown.gr",
+      "source": "Downtown.gr",
       "category": "international"
     },
     {
@@ -684,6 +696,14 @@
       "date": "2022-10-17T07:00:00+00:00",
       "source": "andro.gr",
       "category": "international"
+    },
+    {
+      "id": "252bda3016d7f67c30221081",
+      "title": "#karakasismakeupartist #makeuplook \n📸  Nicholas Mastoras  Breitling Boutique Athens \nTonia Sotiropoulou Sotiris Kontizas - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzcXFGOThpc0ZVQkxkQ1EtTnBfUUp0VFd1ZFEtWUhDMGxfVDAxNlViVWlZZC16VWgzZ04tSUJWNmVsNmRhTGc1aklBaENLbmktSVE?oc=5",
+      "date": "2022-10-14T22:37:31+00:00",
+      "source": "Facebook",
+      "category": "greece"
     },
     {
       "id": "59bb438d093eefb7dc015ee1",

@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-17T18:16:32+00:00",
+  "updated_at": "2026-12-17T22:42:19+00:00",
   "queries": 14,
   "successful_queries": 14,
   "errors": [],
@@ -683,6 +683,14 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGFUc2REZ0I4TmIwNDRQaVJCS2RHZThDZXFyWEZMWVZKODNiZWNiSlRUVm5aUlNIbzV2UzktbVcxTGh0V2wwTEc5RnB5TEhFdVlzRTlxR3lQTG1Wa2t0cXNLaVRFdnNQT1JIM3FMUjIwVXNyVklOc0YwODlRT09MckxvM0xkQTJTM0lpeUVpNA?oc=5",
       "date": "2023-03-28T07:00:00+00:00",
       "source": "mononews.gr",
+      "category": "international"
+    },
+    {
+      "id": "50605e44e8d07c7158c1e2ea",
+      "title": "Breitling: Το brand που έκανε «σφήνα» στο top10 των ελβετικών ρολογιών - Οικονομικός Ταχυδρόμος",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbk9STEJlU1RvdXByTEp5S3l5MlpseXVaQzVNQ3c1UGtoYW5rUG1DZHRLX3RfbFliSzlNYkkyZUI1MHF3enBBNGRqNzdlRXRHMVlzUzU5b2t0YV9XclJRaWdGUUE2RHRTM3l6Qm1lX2NMbWlPVXV3b2YyZEtpX0w0STBrT3FfRXhZWElsTG5qbEFFU3VGV0N1ai1IWUJSbWNJaFVUR0RSN1g?oc=5",
+      "date": "2023-03-28T07:00:00+00:00",
+      "source": "Οικονομικός Ταχυδρόμος",
       "category": "international"
     },
     {

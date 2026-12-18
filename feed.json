@@ -1,9 +1,12 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-18T15:40:46+00:00",
+  "updated_at": "2026-12-18T20:25:57+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 12,
+  "errors": [
+    "\"Breitling\" Athens: HTTPError",
+    "\"Breitling\" site:instagram.com Greece: HTTPError"
+  ],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",

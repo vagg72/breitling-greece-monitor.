@@ -1,9 +1,13 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-17T22:42:19+00:00",
+  "updated_at": "2026-12-18T02:00:11+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 11,
+  "errors": [
+    "\"Breitling\" Ελλάδα: HTTPError",
+    "\"Breitling\" watch launch: HTTPError",
+    "\"Breitling\" site:facebook.com Greece: HTTPError"
+  ],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",

@@ -1,9 +1,15 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-19T06:00:34+00:00",
+  "updated_at": "2026-12-19T13:01:40+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 9,
+  "errors": [
+    "\"Breitling\" Ελλάδα: HTTPError",
+    "\"Breitling\" Athens: HTTPError",
+    "\"Breitling\" Chronomat: HTTPError",
+    "\"Breitling\" Superocean: HTTPError",
+    "\"Breitling\" watch news: HTTPError"
+  ],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",

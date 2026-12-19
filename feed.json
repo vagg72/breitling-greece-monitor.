@@ -1,16 +1,18 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-19T13:01:40+00:00",
+  "updated_at": "2026-12-19T18:11:17+00:00",
   "queries": 14,
-  "successful_queries": 9,
-  "errors": [
-    "\"Breitling\" Ελλάδα: HTTPError",
-    "\"Breitling\" Athens: HTTPError",
-    "\"Breitling\" Chronomat: HTTPError",
-    "\"Breitling\" Superocean: HTTPError",
-    "\"Breitling\" watch news: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
+    {
+      "id": "bdb7fdca271b39d90f31199b",
+      "title": "Ρολόι τύπου Breitling endurance pro καινούργιο \nΓια περισσότερες πληροφορίες ή αλλα ρολόγια στείλτε μου μήνυμα ! - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92S3k5Z3A3cUM1X0Q5R3R0S0lLcEozVTlMdEZxVjhJd0ZBTjY3U3lRME5KYk44REw5SmNrTGduZ0JrZG5MNGtWLTlwSVpJUjhUTF9MZTNNWHk5emFHWnJXQktmbi0xbThoR1lqaGM5d0xXZEZucjhJZndQM2U?oc=5",
+      "date": "2026-12-19T10:07:32+00:00",
+      "source": "Facebook",
+      "category": "international"
+    },
     {
       "id": "71f669a49998351296c82c0e",
       "title": "Η Breitling έφερε την ελβετική ωρολογοποιία στο Esquire Townhouse Athens - Esquire Greece",
@@ -71,7 +73,7 @@
       "id": "36154496ef2c020b738b091e",
       "title": "Στο Esquire Townhouse Athens, η Breitling μάς υποδέχτηκε σε έναν χώρο που συνδύαζε τη γοητεία μιας άλλης εποχής με τη σύγχρονη αισθητική της υψηλής ωρολογοποιίας. Από τα εμβληματικά ρολόγια που ξεχώριζαν στον χώρο μέχρι τις αυθόρμητες στιγμές γ - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Obk1zT1hqRkdGQjFVWnRLTFVSbWJvLTNRSWNrTk82dU5yUXh0YXdNLTRqRTV4YXFza2o0ZXo4cHpvbXA4TllZeDlyS0JGMHh3dUd3dlRn?oc=5",
-      "date": "2026-12-01T11:00:55+00:00",
+      "date": "2026-12-01T08:00:00+00:00",
       "source": "Instagram",
       "category": "greece"
     },

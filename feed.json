@@ -1,11 +1,12 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-18T20:25:57+00:00",
+  "updated_at": "2026-12-19T00:13:04+00:00",
   "queries": 14,
-  "successful_queries": 12,
+  "successful_queries": 11,
   "errors": [
     "\"Breitling\" Athens: HTTPError",
-    "\"Breitling\" site:instagram.com Greece: HTTPError"
+    "\"Breitling\" boutique Greece: HTTPError",
+    "\"Breitling\" site:youtube.com: HTTPError"
   ],
   "items": [
     {
@@ -45,6 +46,14 @@
       "title": "Στο Esquire Townhouse Athens, η Breitling δημιούργησε ένα σκηνικό που έφερε τη vintage αισθητική στο σήμερα, με πρωταγωνιστές τα εμβληματικά της ρολόγια. Retro έπιπλα, ένα εντυπωσιακό τζάκι και μικρές σχεδιαστικές λεπτομέρειες συνέθεσαν έναν χώρο π - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MZk1vVGRZWGtMSXV4ak9EdzIwT1BzMWxKTGUwYWlmcU4tV2JCU1dTNmlmdWtmUVBpSW5rQlFaQkN5NUppbjdjbzdrOW9GT05tTUE?oc=5",
       "date": "2026-12-08T09:31:05+00:00",
+      "source": "Instagram",
+      "category": "greece"
+    },
+    {
+      "id": "c761331532d1774117ec110f",
+      "title": "Breitling Navitimer. Η γοητεία μιας διαχρονικής υπογραφής. Available now at KOURTIS. ATHENS 1981 Fine Timepieces & Jewellery ora-kourtis.gr #Kourtis1981 - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd083dnU3UVpWZl9CdS0wMDFkWjh1QzNmMlg4S3lkZS1XUTFSNW9RZlRrQlVIeVNuSTVYdk41cDRzUU5IOEVOR3F6YlczWGtSbmc?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
       "source": "Instagram",
       "category": "greece"
     },

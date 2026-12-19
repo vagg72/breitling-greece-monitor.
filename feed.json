@@ -1,13 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-19T00:13:04+00:00",
+  "updated_at": "2026-12-19T06:00:34+00:00",
   "queries": 14,
-  "successful_queries": 11,
-  "errors": [
-    "\"Breitling\" Athens: HTTPError",
-    "\"Breitling\" boutique Greece: HTTPError",
-    "\"Breitling\" site:youtube.com: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "71f669a49998351296c82c0e",

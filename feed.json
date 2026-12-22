@@ -1,12 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-22T01:16:05+00:00",
+  "updated_at": "2026-12-22T08:40:21+00:00",
   "queries": 14,
-  "successful_queries": 12,
-  "errors": [
-    "\"Breitling\" partnership: HTTPError",
-    "\"Breitling\" site:youtube.com: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "bdb7fdca271b39d90f31199b",
@@ -14,6 +11,14 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92S3k5Z3A3cUM1X0Q5R3R0S0lLcEozVTlMdEZxVjhJd0ZBTjY3U3lRME5KYk44REw5SmNrTGduZ0JrZG5MNGtWLTlwSVpJUjhUTF9MZTNNWHk5emFHWnJXQktmbi0xbThoR1lqaGM5d0xXZEZucjhJZndQM2U?oc=5",
       "date": "2026-12-19T10:07:32+00:00",
       "source": "Facebook",
+      "category": "international"
+    },
+    {
+      "id": "43baecebc83ce789d4005c6a",
+      "title": "Ο Γιάννης Αντετοκούνμπο λανσάρει σε συνεργασία με τη Breitling τη νέα σειρά ρολογιών Chronomat που φέρει το όνομά του - Newsbeast",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmowRDlUdVlxNHVhc3Q1MGZ0eEVYLWQ2TDBndkI5UTdRNjgzdHlqYmNYZ3BrTFN5dWxaOGtTdUV0T01USWJkeVR1eFNZbDZTczgzcW9oakR5MGFjRUVBcUVxbXYwcjFscjB1dmtuRFdrNzJ5RFhwdmxpNWpacGF1UDJJdk9QaWt4WmdXUFd4eC1FeGFFY1VQNGdYdHdQQjgzWjc3UzB3M0lnUlVudGNWUHI1cW45aERNRGdaYTlMd19tdnFSNUJqSi1tVXdfeHZ0NWdTZEFWd2t6bzdIRXBXbVBhalNvNGRKTXkwOVJTclM4bWN2VFo2QW1zODhSZw?oc=5",
+      "date": "2026-12-16T04:31:59+00:00",
+      "source": "Newsbeast",
       "category": "international"
     },
     {
@@ -47,6 +52,14 @@
       "date": "2026-12-11T08:00:00+00:00",
       "source": "Instagram",
       "category": "international"
+    },
+    {
+      "id": "6be764d9c582041a19c94d79",
+      "title": "Breitling Superocean Heritage Chronograph. Άμεσα διαθέσιμο στην ΚΟΥΡΤΗΣ. Available now at KOURTIS. ATHENS 1981 ora-kourtis.gr #Kourtis1981 - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SeUZJZk0xb0RKTHROUklYc19KRmxRSnFRU1g0WElyVXk1Z1V5TTZsMzdQV2pKODdxUk9takZfa3RFaS1wVTd0UlI5aFBRSGxHZlE?oc=5",
+      "date": "2026-12-10T08:00:00+00:00",
+      "source": "Instagram",
+      "category": "greece"
     },
     {
       "id": "7c30055f245c22f791600610",
@@ -569,14 +582,6 @@
       "category": "international"
     },
     {
-      "id": "43baecebc83ce789d4005c6a",
-      "title": "Ο Γιάννης Αντετοκούνμπο λανσάρει σε συνεργασία με τη Breitling τη νέα σειρά ρολογιών Chronomat που φέρει το όνομά του - Newsbeast",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmowRDlUdVlxNHVhc3Q1MGZ0eEVYLWQ2TDBndkI5UTdRNjgzdHlqYmNYZ3BrTFN5dWxaOGtTdUV0T01USWJkeVR1eFNZbDZTczgzcW9oakR5MGFjRUVBcUVxbXYwcjFscjB1dmtuRFdrNzJ5RFhwdmxpNWpacGF1UDJJdk9QaWt4WmdXUFd4eC1FeGFFY1VQNGdYdHdQQjgzWjc3UzB3M0lnUlVudGNWUHI1cW45aERNRGdaYTlMd19tdnFSNUJqSi1tVXdfeHZ0NWdTZEFWd2t6bzdIRXBXbVBhalNvNGRKTXkwOVJTclM4bWN2VFo2QW1zODhSZw?oc=5",
-      "date": "2024-06-24T07:00:00+00:00",
-      "source": "Newsbeast",
-      "category": "international"
-    },
-    {
       "id": "a881d9d99033443f28ee80ff",
       "title": "Θεσσαλονίκη: Εγκαίνια της πρώτης επίσημης boutique της Breitling - Cosmopoliti.com",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemJtenlkR0ZMckNBS0FHc3J0eXkySEhycWx1S0tBN0cwSmJNNUExWEsySjFibEpOZ0hPQ1c2bzR4TFQ3RVBUd0ZrS0oyNFBGQ2hTQzRBNVlBRVNwdzlVNWRpbmNwYi1GT1RWRUFCa251YU95azUyUVNJSy1Ua1J3bnU1R3NaMjZOWnJiSzhFM09pTVk?oc=5",
@@ -726,6 +731,14 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0x3eGNmTkdpcEt3TlZjTHE0VmUxN1N6VG1nTkk3RXQ1RzFjY3NaamNMZGxuR1p0VHZpeHl2VnQ3QkcwZFY0bU1qV3FSa1dFRHlyWTJNVERXZGl5V1RidzBrb0tSWkdCSThYaWVhVGVPX3dDMkFfemNUbGNsazZUZDEtZURqYUlpLUZjUHdpVVVVYjBDQklvNzEzS2k1b3NZMkVtYWdkNUxlb3JmVFAyYmk4TXRYUdIBvgFBVV95cUxNVFpCRXlmM1JRMUd4UFJ2X2w4RVhKZGp1WVdxd0gwLWJfcC02RjQzU1BoWGI5bWJVc1ZfZmluQWFTRm94Vks2ekswQ0hOYXJKZW9hQ2p4M2pIb1cxSU1QYkJHNlhXTjJkdS1jQklhS2QyTWhObENnaU9hYUpQcmhMejB4TFpqcC1WLVlMTTlpTGVXbm9iSDktWFFrRVFwbFJuRmdsZkgtWGM2OHZuT1RyU05YclVDMU85ZDZBZkhR?oc=5",
       "date": "2023-06-08T07:00:00+00:00",
       "source": "Ladylike.gr",
+      "category": "greece"
+    },
+    {
+      "id": "4a5f3456fd82f85a17f5a954",
+      "title": "Breitling Superocean – Service\n\nΜε ιστορία που ξεκινά το 1957, η σειρά Breitling Superocean αποτελεί σημείο αναφοράς στον κόσμο των καταδυτικών ρολογιών.\n\nΣπορ χαρακτήρας, ανθεκτικότητα και υψηλή ωρολογοποιία συναντιούνται σε έναν εμβληματικό σχεδιασμό.\n\nΕξειδικευμένη συντήρηση με στόχο τη διατήρηση της ακρίβειας, της αξιοπιστίας και της υψηλής απόδοσης του μηχανισμού.\n\n• Λεωφ.Ιασωνίδου 28, Ελληνικό - 2114173079 \n• Στρ.Καραισκάκη 89, Χαϊδάρι - 2105326541 \n\n#tzavaras #tzavarasluxurywatches #watchrepair #rolex #breitling - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTTNaRUo1WGZLbnEzRER6eWt0ZDM1RlJndDRteEpWclpUVnlnMW5UWXZDNloxaDNENGp5TE52SVRUWlpPZzExQldCQjVXYXFxQ1RiZlVyTy1hSjgzVUQ2ZExwQ2Z1bWlMcFhXVko0a1dkdE91V2RkY0ZsREpwaGkwYkxJblJkdVVoemNEWWt6MGtPY2RyTExUakVvd094RjVSRzdSdVhiLVV2TVhNWGR2VWl6UnBxYU5LdzVBSWN2T2lRV0ZHQ2V3c05UWWIwUVFMZFhRckdoWHRWSDBfWEUtTUp6WnhsOWt6QjNlSXBSTDltdjNFbUFiSUVMRTkza1dwNFpoNVF0d3M?oc=5",
+      "date": "2023-05-23T17:19:59+00:00",
+      "source": "Facebook",
       "category": "greece"
     },
     {

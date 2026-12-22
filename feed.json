@@ -1,9 +1,13 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-22T16:35:04+00:00",
+  "updated_at": "2026-12-22T21:51:05+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 11,
+  "errors": [
+    "\"Breitling\" ελληνικά ρολόγια: HTTPError",
+    "\"Breitling\" Chronomat: HTTPError",
+    "\"Breitling\" watch news: HTTPError"
+  ],
   "items": [
     {
       "id": "c4354a7fc4558b6b7f0732ed",
@@ -699,6 +703,14 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uc2ppZ3N2MlVmZGpZVklBaVZiT1c3V0VUX0lQeFZoM2FTVVFRWVVzYTVET2VDUlA3dlQ5YzdFZmNLYWlPVjZmU1FZbk0zTVdHZDk4VFZQeUpqOE5HUXY4?oc=5",
       "date": "2024-02-22T15:54:25+00:00",
       "source": "Facebook",
+      "category": "international"
+    },
+    {
+      "id": "8ee3f768fb73759168e37a8e",
+      "title": "Oι επιλογές της Charlize Theron για τον καρπό, έχουν την υπογραφή της Breitling - Hello.cy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjJybTh6TFJOa1ViSndWa08zQjh2aUItelUwaGZZWFdkWWZwRkotZm82R1dGb0wyWWR1SHpLVXdLY2s5TGxKRGkyTUhNbVFNVGpvYjJWbkcyal95RHRGcFBVdkEtSFVGRkNqYjdyaU9kQnBUeWdrWGVkQjJjMlZ1aTg3Q0tQMzNmMjlvZ05keVBBN28tWnZOTXh5MWVQNHJIMnp5VjFfbmdaUE1CU3hIYXpDUQ?oc=5",
+      "date": "2024-02-22T08:00:00+00:00",
+      "source": "Hello.cy",
       "category": "international"
     },
     {

@@ -1,9 +1,11 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-23T09:45:08+00:00",
+  "updated_at": "2026-12-23T17:08:10+00:00",
   "queries": 14,
-  "successful_queries": 14,
-  "errors": [],
+  "successful_queries": 13,
+  "errors": [
+    "\"Breitling\" Greece: HTTPError"
+  ],
   "items": [
     {
       "id": "c4354a7fc4558b6b7f0732ed",
@@ -66,6 +68,14 @@
       "title": "Breitling Superocean Heritage Chronograph. Άμεσα διαθέσιμο στην ΚΟΥΡΤΗΣ. Available now at KOURTIS. ATHENS 1981 ora-kourtis.gr #Kourtis1981 - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SeUZJZk0xb0RKTHROUklYc19KRmxRSnFRU1g0WElyVXk1Z1V5TTZsMzdQV2pKODdxUk9takZfa3RFaS1wVTd0UlI5aFBRSGxHZlE?oc=5",
       "date": "2026-12-10T08:00:00+00:00",
+      "source": "Instagram",
+      "category": "greece"
+    },
+    {
+      "id": "9648de0cecfb9357e97857ea",
+      "title": "Έντονη προσωπικότητα. Ανεπιτήδευτη κομψότητα. Breitling Superocean. Distinctive character. Effortless elegance. Άμεσα διαθέσιμο | Available now at KOURTIS. ATHENS 1981 Fine Timepieces & Jewellery ora-kourtis.gr #Kourtis1981 - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5TEI1WFhyUGwtSWEyb1I4a3BXTTMwNHRXUFluTFpPRHlXbHBGZ3ZYd1BwLTJlX1laV0xmaUo1TnZ5OGJPd3N1Sm1MbjVXMDRXWHc?oc=5",
+      "date": "2026-12-09T08:00:00+00:00",
       "source": "Instagram",
       "category": "greece"
     },

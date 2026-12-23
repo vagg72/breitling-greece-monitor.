@@ -1,12 +1,14 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-22T21:51:05+00:00",
+  "updated_at": "2026-12-23T02:02:04+00:00",
   "queries": 14,
-  "successful_queries": 11,
+  "successful_queries": 9,
   "errors": [
-    "\"Breitling\" ελληνικά ρολόγια: HTTPError",
-    "\"Breitling\" Chronomat: HTTPError",
-    "\"Breitling\" watch news: HTTPError"
+    "\"Breitling\" Ελλάδα: HTTPError",
+    "\"Breitling\" boutique Greece: HTTPError",
+    "\"Breitling\" Navitimer: HTTPError",
+    "\"Breitling\" Superocean: HTTPError",
+    "\"Breitling\" site:youtube.com: HTTPError"
   ],
   "items": [
     {
@@ -23,6 +25,14 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92S3k5Z3A3cUM1X0Q5R3R0S0lLcEozVTlMdEZxVjhJd0ZBTjY3U3lRME5KYk44REw5SmNrTGduZ0JrZG5MNGtWLTlwSVpJUjhUTF9MZTNNWHk5emFHWnJXQktmbi0xbThoR1lqaGM5d0xXZEZucjhJZndQM2U?oc=5",
       "date": "2026-12-19T10:07:32+00:00",
       "source": "Facebook",
+      "category": "international"
+    },
+    {
+      "id": "43baecebc83ce789d4005c6a",
+      "title": "Ο Γιάννης Αντετοκούνμπο λανσάρει σε συνεργασία με τη Breitling τη νέα σειρά ρολογιών Chronomat που φέρει το όνομά του - Newsbeast",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmowRDlUdVlxNHVhc3Q1MGZ0eEVYLWQ2TDBndkI5UTdRNjgzdHlqYmNYZ3BrTFN5dWxaOGtTdUV0T01USWJkeVR1eFNZbDZTczgzcW9oakR5MGFjRUVBcUVxbXYwcjFscjB1dmtuRFdrNzJ5RFhwdmxpNWpacGF1UDJJdk9QaWt4WmdXUFd4eC1FeGFFY1VQNGdYdHdQQjgzWjc3UzB3M0lnUlVudGNWUHI1cW45aERNRGdaYTlMd19tdnFSNUJqSi1tVXdfeHZ0NWdTZEFWd2t6bzdIRXBXbVBhalNvNGRKTXkwOVJTclM4bWN2VFo2QW1zODhSZw?oc=5",
+      "date": "2026-12-16T04:31:59+00:00",
+      "source": "Newsbeast",
       "category": "international"
     },
     {
@@ -583,14 +593,6 @@
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYklIR19QOGw1YWN6WUh2S2xrWkNfNkh0OV9yT0dGMElGc2RhQ3d4RnFsZ0tNNHVIc0lYOHpvRXQ1YjJnR2poVHIxdV9KY0ROSUtERUI3OVZwUmVyeXdJX1JMRUlwb1cwZTFrWHduOG1iNDR1azhGcXQ5NnVNQjk5YlZXeW5kNUNRU2V6dmRtQWFmSzFrbC1tMmhSUEIwNENMNlpHaklzcGIxUGpocnRmSm94VE5vX0pnX1hZamNCdzFhUzV1N0NsS3BkV0NzS0ZmN0lLTmVMT295bloya3pYbtIB6AFBVV95cUxNNlhySDlUOHRxd0Z1LW5ZZFZlVW8tMzZmODZTLTNlQXpEV1E0aXFJX0lvR1pKdHByc2p0SFQ4UXV2bEc3M0FCdDBxMnBLS1lzMjk0c2YzeDByRXItVV85YWREMTE2ZncxYUlBaWc1eXJhcTJXQlVZS0hvWFZYc0VLaU5CcmZSRUdVZkJ6elVPOXhIdHZIamtHTTZJSEJSdm9yWTBQN2tjSmVsd2htejBpWVQySkl1TVQtbDdDWU51SV9TNTRvTGh4UWs4Uk14aXJyYTZub25SZ0hESldNbExRRW1nNklLTTdo?oc=5",
       "date": "2024-07-02T07:00:00+00:00",
       "source": "Oneman.gr",
-      "category": "international"
-    },
-    {
-      "id": "43baecebc83ce789d4005c6a",
-      "title": "Ο Γιάννης Αντετοκούνμπο λανσάρει σε συνεργασία με τη Breitling τη νέα σειρά ρολογιών Chronomat που φέρει το όνομά του - Newsbeast",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmowRDlUdVlxNHVhc3Q1MGZ0eEVYLWQ2TDBndkI5UTdRNjgzdHlqYmNYZ3BrTFN5dWxaOGtTdUV0T01USWJkeVR1eFNZbDZTczgzcW9oakR5MGFjRUVBcUVxbXYwcjFscjB1dmtuRFdrNzJ5RFhwdmxpNWpacGF1UDJJdk9QaWt4WmdXUFd4eC1FeGFFY1VQNGdYdHdQQjgzWjc3UzB3M0lnUlVudGNWUHI1cW45aERNRGdaYTlMd19tdnFSNUJqSi1tVXdfeHZ0NWdTZEFWd2t6bzdIRXBXbVBhalNvNGRKTXkwOVJTclM4bWN2VFo2QW1zODhSZw?oc=5",
-      "date": "2024-06-24T07:00:00+00:00",
-      "source": "Newsbeast",
       "category": "international"
     },
     {

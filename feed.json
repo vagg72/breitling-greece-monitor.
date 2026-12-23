@@ -1,15 +1,9 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-23T02:02:04+00:00",
+  "updated_at": "2026-12-23T09:45:08+00:00",
   "queries": 14,
-  "successful_queries": 9,
-  "errors": [
-    "\"Breitling\" Ελλάδα: HTTPError",
-    "\"Breitling\" boutique Greece: HTTPError",
-    "\"Breitling\" Navitimer: HTTPError",
-    "\"Breitling\" Superocean: HTTPError",
-    "\"Breitling\" site:youtube.com: HTTPError"
-  ],
+  "successful_queries": 14,
+  "errors": [],
   "items": [
     {
       "id": "c4354a7fc4558b6b7f0732ed",
@@ -713,6 +707,14 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjJybTh6TFJOa1ViSndWa08zQjh2aUItelUwaGZZWFdkWWZwRkotZm82R1dGb0wyWWR1SHpLVXdLY2s5TGxKRGkyTUhNbVFNVGpvYjJWbkcyal95RHRGcFBVdkEtSFVGRkNqYjdyaU9kQnBUeWdrWGVkQjJjMlZ1aTg3Q0tQMzNmMjlvZ05keVBBN28tWnZOTXh5MWVQNHJIMnp5VjFfbmdaUE1CU3hIYXpDUQ?oc=5",
       "date": "2024-02-22T08:00:00+00:00",
       "source": "Hello.cy",
+      "category": "international"
+    },
+    {
+      "id": "44c255fae58895068544bf2e",
+      "title": "Breitling x Victoria Beckham. Το είδωλο της μόδας υπογράφει με το προσωπικό της στιλ, την περιορισμένης έκδοσης συλλογή Chronomat 36 Victoria Beckham. Read more on www.moretrends.gr #moretrends #moretrendsmagazine #lifestylemagazine #breitlin - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQUlpVjhiQ1lUajQ5R3pfcDI0TEVQX0xtaDFSLWphZ2tLR2w3S1gxU2t0dUVHUFlHVFlDckxDcFZZVmw4V21rMnloWnFrYWl3NGc?oc=5",
+      "date": "2024-02-06T08:00:00+00:00",
+      "source": "Instagram",
       "category": "international"
     },
     {
